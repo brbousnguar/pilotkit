@@ -28,6 +28,15 @@
   </p>
 </div>
 
+> [!IMPORTANT]
+> **pilotkit is retired (December 2026) and no longer maintained.** The last version is 0.4.0.
+> The GitHub Copilot app now does the same job with public pieces, nothing to install by hand:
+> - **Jira and Confluence:** the *Atlassian Rovo* connector in the app's catalogue (Atlassian's own MCP server).
+> - **A Jira board next to the chat:** the *Jira* canvas in the same catalogue.
+> - **AI credits:** the [`ai-credits-breakdown`](https://github.com/github/awesome-copilot/tree/main/extensions/ai-credits-breakdown) plugin from awesome-copilot.
+>
+> The code stays here, read-only, under Apache-2.0.
+
 ---
 
 ## What it does
